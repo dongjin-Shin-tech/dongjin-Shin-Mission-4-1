@@ -38,8 +38,8 @@
 홍아린AI : 챗GPT로 왕초보도 가능한 AI 홈페이지 제작법 총정리 | 코덱스 AI 웹사이트 제작
 https://www.youtube.com/watch?v=EEOsKzqGKoU
 
-
-
+템플릿하우스
+https://www.youtube.com/watch?v=YoBD-K1RPwM
 
 
 
