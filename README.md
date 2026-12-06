@@ -41,6 +41,9 @@ https://www.youtube.com/watch?v=EEOsKzqGKoU
 외주비 300만 원 아끼는 법. GPT 아스트라 디자인 100% 자동화 | 랜딩페이지·카드뉴스·PPT·영상편집
 https://www.youtube.com/watch?v=gHhb5Lxkt2Q&t=59s
 
+외주 맡기기 전에 보세요! 코딩 0줄로 실제 운영 가능한 AI 홈페이지 만들기 | 쇼핑몰 제작부터 로그인·주문·메일·직원 권한까지 (클로드 코드 + Weegloo)
+https://www.youtube.com/watch?v=6M5RVoMLjaM&t=125s
+
 
 템플릿하우스
 https://www.youtube.com/watch?v=YoBD-K1RPwM
