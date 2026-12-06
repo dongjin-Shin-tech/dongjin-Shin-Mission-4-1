@@ -38,6 +38,10 @@
 홍아린AI : 챗GPT로 왕초보도 가능한 AI 홈페이지 제작법 총정리 | 코덱스 AI 웹사이트 제작
 https://www.youtube.com/watch?v=EEOsKzqGKoU
 
+외주비 300만 원 아끼는 법. GPT 아스트라 디자인 100% 자동화 | 랜딩페이지·카드뉴스·PPT·영상편집
+https://www.youtube.com/watch?v=gHhb5Lxkt2Q&t=59s
+
+
 템플릿하우스
 https://www.youtube.com/watch?v=YoBD-K1RPwM
 
