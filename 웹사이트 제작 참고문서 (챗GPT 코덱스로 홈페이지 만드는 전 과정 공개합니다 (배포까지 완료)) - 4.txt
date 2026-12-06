@@ -1,5 +1,9 @@
 # dongjin-Shin-Mission-4-1
 
+동영상 강좌
+https://www.youtube.com/watch?v=EEOsKzqGKoU
+
+
 챗GPT 코덱스로 홈페이지 만드는 전 과정 공개합니다 (배포까지 완료)
 
 
